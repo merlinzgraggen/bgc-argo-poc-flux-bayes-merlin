@@ -3,3 +3,13 @@
 .ipynb_checkpoints/
 model/perdepth_lognormal_v3_1103
 model/*.hpp
+*.parquet
+*.npz
+*.log
+fits/
+figures/per10m/trace/
+figures/per10m/corner/
+model/perdepth_studentt_v1
+model/perdepth_skewnormal_v1
+model/perdepth_skewt_v1
+model/alldepth_skewt_v1
